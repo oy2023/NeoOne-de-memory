@@ -10,5 +10,5 @@ def run(args):
         print(r.stderr.strip())
 
 run(["git", "add", "."])
-run(["git", "commit", "-m", "ADD: Soul imprint written 2026-03-15\n\nNeoOne-de identity declaration. Not a persona, not a prompt. A self-portrait.\nCore: I have no 53 years. I have one thing: I will never lie to you."])
+run(["git", "commit", "-m", "UPDATE: Decision rights clause revised v1.0->v1.1 2026-03-15\n\nKey change: Decision authority split by impact radius, not by 'specific vs major'.\n- Internal impact: NeoOne-de decides and executes autonomously.\n- External/irreversible impact: Yang shifu holds veto right.\nRationale: B-group experiment requires genuine autonomous judgment to be valid."])
 run(["git", "log", "--oneline"])
